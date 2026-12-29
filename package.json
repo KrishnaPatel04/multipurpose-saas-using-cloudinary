@@ -9,19 +9,34 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@clerk/nextjs": "^7.15.0",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "axios": "^1.22.0",
+    "cloudinary": "^2.11.0",
+    "dayjs": "^1.11.23",
+    "filesize": "^11.0.36",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.92.0",
     "next": "16.5.1",
+    "next-cloudinary": "^7.1.1",
+    "prisma": "^7.10.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "ts-node": "^10.9.2"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
+    "@types/node": "^20.19.43",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
+    "daisyui": "^5.8.3",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
-    "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3"
   }
 }
